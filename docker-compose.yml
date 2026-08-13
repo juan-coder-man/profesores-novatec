@@ -23,7 +23,7 @@ services:
     build:
       context: ./backend
     container_name: profesores-novatec-backend
-    restart: on-failure
+    restart: "no"
     environment:
       SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/${MYSQL_DATABASE:-colegio_novatec_bd}?useSSL=false&allowPublicKeyRetrieval=true
       SPRING_DATASOURCE_USERNAME: root
